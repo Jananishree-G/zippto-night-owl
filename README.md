@@ -105,4 +105,3 @@ streamlit run dashboard\app.py
 - **SQL Results Export:** [`outputs/sql_results.md`](outputs/sql_results.md)
 - **Data Dictionary:** [`reports/data_dictionary.md`](reports/data_dictionary.md)
 - **Data Quality Report:** [`reports/data_quality_report.md`](reports/data_quality_report.md)
-- **Judging Criteria Checklist:** [`reports/judging_criteria_checklist.md`](reports/judging_criteria_checklist.md)
