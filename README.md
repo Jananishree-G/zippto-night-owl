@@ -105,3 +105,7 @@ streamlit run dashboard\app.py
 - **SQL Results Export:** [`outputs/sql_results.md`](outputs/sql_results.md)
 - **Data Dictionary:** [`reports/data_dictionary.md`](reports/data_dictionary.md)
 - **Data Quality Report:** [`reports/data_quality_report.md`](reports/data_quality_report.md)
+
+---
+
+##Live dashboard : https://jananishree-g-zippto-night-owl-dashboardapp-7h7jo5.streamlit.app/?utm_source=chatgpt.com
