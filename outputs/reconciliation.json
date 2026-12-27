@@ -1,0 +1,219 @@
+{
+  "python_answers": {
+    "Q01_delivered_all_16w": 316981,
+    "Q02_net_gmv_by_city": {
+      "Bengaluru": 32123771.74,
+      "Mumbai": 29164027.49,
+      "Gurugram": 17017372.66,
+      "Hyderabad": 16815852.52
+    },
+    "Q03_night_share_pct": 16.89,
+    "Q04_aov_night": 475.08,
+    "Q04_aov_day": 575.3,
+    "Q05_ontime_night_pct": 80.31,
+    "Q05_ontime_day_pct": 66.58,
+    "Q06_cm_night_per_order": -21.52,
+    "Q06_cm_day_per_order": 97.17,
+    "Q07_worst_city": "Hyderabad",
+    "Q07_city_cm_night": {
+      "Bengaluru": -1.77,
+      "Gurugram": -50.65,
+      "Hyderabad": -52.14,
+      "Mumbai": -9.41
+    },
+    "Q08_night_repeat_rate_pct": 85.72,
+    "Q09_refund_rate_night_pct": 2.72,
+    "Q09_refund_rate_day_pct": 1.81,
+    "Q10_dups_removed": 3702,
+    "Q11_utc_raw_rows": 102224,
+    "Q12_exp_control_rate": 0.6501,
+    "Q12_exp_free_delivery_rate": 0.7467,
+    "Q12_exp_lift_pct": 14.85,
+    "Q12_exp_control_users": 20902,
+    "Q12_exp_free_delivery_users": 21098,
+    "Q12_exp_control_orders": 13589,
+    "Q12_exp_free_delivery_orders": 15754
+  },
+  "reconciliation": {
+    "all_match": true,
+    "total_checks": 25,
+    "failed": [],
+    "checks": [
+      {
+        "metric": "Q01_delivered_all_16w",
+        "sql": 316981,
+        "python": 316981,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q02_net_gmv_Bengaluru",
+        "sql": 32123771.74,
+        "python": 32123771.74,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q02_net_gmv_Mumbai",
+        "sql": 29164027.49,
+        "python": 29164027.49,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q02_net_gmv_Gurugram",
+        "sql": 17017372.66,
+        "python": 17017372.66,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q02_net_gmv_Hyderabad",
+        "sql": 16815852.52,
+        "python": 16815852.52,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q03_night_share_pct",
+        "sql": 16.89,
+        "python": 16.89,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q04_aov_night",
+        "sql": 475.08,
+        "python": 475.08,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q04_aov_day",
+        "sql": 575.3,
+        "python": 575.3,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q05_ontime_night_pct",
+        "sql": 80.31,
+        "python": 80.31,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q05_ontime_day_pct",
+        "sql": 66.58,
+        "python": 66.58,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q06_cm_night_per_order",
+        "sql": -21.52,
+        "python": -21.52,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q06_cm_day_per_order",
+        "sql": 97.17,
+        "python": 97.17,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q07_worst_city",
+        "sql": "Hyderabad",
+        "python": "Hyderabad",
+        "diff": null,
+        "match": true
+      },
+      {
+        "metric": "Q07_cm_night_Hyderabad",
+        "sql": -52.14,
+        "python": -52.14,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q07_cm_night_Gurugram",
+        "sql": -50.65,
+        "python": -50.65,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q07_cm_night_Mumbai",
+        "sql": -9.41,
+        "python": -9.41,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q07_cm_night_Bengaluru",
+        "sql": -1.77,
+        "python": -1.77,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q08_night_repeat_rate_pct",
+        "sql": 85.72,
+        "python": 85.72,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q09_refund_rate_night_pct",
+        "sql": 2.72,
+        "python": 2.72,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q09_refund_rate_day_pct",
+        "sql": 1.81,
+        "python": 1.81,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q10_dups_removed",
+        "sql": 3702,
+        "python": 3702,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q11_utc_raw_rows",
+        "sql": 102224,
+        "python": 102224,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q12_exp_control_rate",
+        "sql": 0.6501,
+        "python": 0.6501,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q12_exp_free_delivery_rate",
+        "sql": 0.7467,
+        "python": 0.7467,
+        "diff": 0.0,
+        "match": true
+      },
+      {
+        "metric": "Q12_exp_lift_pct",
+        "sql": 14.85,
+        "python": 14.85,
+        "diff": 0.0,
+        "match": true
+      }
+    ]
+  }
+}

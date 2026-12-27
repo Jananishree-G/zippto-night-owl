@@ -1,0 +1,66 @@
+{
+  "bonus_1_observational_daytime": {
+    "warning": "OBSERVATIONAL ONLY \u2014 NOT CAUSAL. Night orderers may already be heavier app users.",
+    "segments": [
+      {
+        "segment": "Day-Only / No Night",
+        "customers": 33032,
+        "avg_pre_launch_day_orders": 3.4,
+        "avg_pre_launch_day_gmv": 1960.87,
+        "avg_post_launch_day_orders": 3.44,
+        "avg_post_launch_day_gmv": 1978.02,
+        "day_orders_change_pct": 1.12
+      },
+      {
+        "segment": "Night Orderers",
+        "customers": 8968,
+        "avg_pre_launch_day_orders": 3.45,
+        "avg_pre_launch_day_gmv": 1991.08,
+        "avg_post_launch_day_orders": 3.44,
+        "avg_post_launch_day_gmv": 1976.54,
+        "day_orders_change_pct": -0.43
+      }
+    ]
+  },
+  "bonus_2_forecast_4w_night": {
+    "method": "Day-of-Week Seasonal Mean Baseline (trained on 56 post-launch days, Weeks 9\u201316)",
+    "linear_trend_orders_per_day": -1.039,
+    "linear_trend_p_value": 0.0,
+    "backtest_window": "Weeks 15\u201316 (14-day holdout after training Weeks 9\u201314)",
+    "backtest_mae_orders_per_day": 23.4,
+    "backtest_rmse_orders_per_day": 29.34,
+    "backtest_mape_pct": 4.76,
+    "total_4w_forecast_orders": 14672.0,
+    "weekly_forecast": [
+      {
+        "week_num": 17,
+        "forecast_orders": 3667.9,
+        "lower_95": 3507.0,
+        "upper_95": 3829.0
+      },
+      {
+        "week_num": 18,
+        "forecast_orders": 3667.9,
+        "lower_95": 3507.0,
+        "upper_95": 3829.0
+      },
+      {
+        "week_num": 19,
+        "forecast_orders": 3667.9,
+        "lower_95": 3507.0,
+        "upper_95": 3829.0
+      },
+      {
+        "week_num": 20,
+        "forecast_orders": 3667.9,
+        "lower_95": 3507.0,
+        "upper_95": 3829.0
+      }
+    ],
+    "limitations": [
+      "Only 8 post-launch weeks (56 days) exist \u2014 insufficient to capture monthly/holiday/seasonality effects.",
+      "Assumes constant pricing, free-delivery exposure, promo cadence, and 16 active night stores.",
+      "Does not model competitive actions, weather shocks, or festival spikes (e.g., year-end)."
+    ]
+  }
+}
